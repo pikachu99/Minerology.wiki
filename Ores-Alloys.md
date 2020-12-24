@@ -1,178 +1,177 @@
 ## Ores
 ### IRL Ores
-Actinium
-Aluminum
-Barium
-Beryllium
-Bismuth
-Cadmium
-Caesium
-Calcium
-Cerium
-Chromium
-Cobalt
-Copper
-Dysprosium
-Erbium
-Europium
-Francium
-Gadolinium
-Gallium
-Hafnium
-Holmium
-Indium
-Iridium
-Lanthanum
-Lead
-Lithium
-Lutetium
-Magnesium
-Manganese
-Mendelevium
-Mercury
-Molybdenum
-Neodymium
-Nickel
-Niobium
-Osmium
-Palladium
-Platinum
-Plutonium
-Potassium
-Praseodymium
-Promethium
-Protactinium
-Radium
-Rhenium
-Rhodium
-Rubidium
-Ruthenium
-Samarium
-Scandium
-Silver
-Sodium
-Strontium
-Tantalum
-Technetium
-Terbium
-Thallium
-Thorium
-Thulium
-Tin
-Titanium
-Tungsten
-Uranium
-Vanadium
-Ytterbium
-Yttrium
-Zinc
-Zirconium
-Ruby
-Sapphire
-Amber
-Aegirine
-Amethyst
-Arctite
-Apatite
-Azurite
-Barite
-Bauxite
-Beryl
-Calcite
-Cinnabar
-Diopside
-Fluorite
-Jade
-Kyanite
-Topaz
-Sulfur
-Phosphorus
-Selenium
-Antimony
-Arsenic
-Boron
-Geramium
-Tellurium
-Silicon
-Polonium
+* Actinium
+* Aluminum
+* Barium
+* Beryllium
+* Bismuth
+* Cadmium
+* Caesium
+* Calcium
+* Cerium
+* Chromium
+* Cobalt
+* Copper
+* Dysprosium
+* Erbium
+* Europium
+* Francium
+* Gadolinium
+* Gallium
+* Hafnium
+* Holmium
+* Indium
+* Iridium
+* Lanthanum
+* Lead
+* Lithium
+* Lutetium
+* Magnesium
+* Manganese
+* Mendelevium
+* Mercury
+* Molybdenum
+* Neodymium
+* Nickel
+* Niobium
+* Osmium
+* Palladium
+* Platinum
+* Plutonium
+* Potassium
+* Praseodymium
+* Promethium
+* Protactinium
+* Radium
+* Rhenium
+* Rhodium
+* Rubidium
+* Ruthenium
+* Samarium
+* Scandium
+* Silver
+* Sodium
+* Strontium
+* Tantalum
+* Technetium
+* Terbium
+* Thallium
+* Thorium
+* Thulium
+* Tin
+* Titanium
+* Tungsten
+* Uranium
+* Vanadium
+* Ytterbium
+* Yttrium
+* Zinc
+* Zirconium
+* Ruby
+* Sapphire
+* Amber
+* Aegirine
+* Amethyst
+* Arctite
+* Apatite
+* Azurite
+* Barite
+* Bauxite
+* Beryl
+* Calcite
+* Cinnabar
+* Diopside
+* Fluorite
+* Jade
+* Kyanite
+* Topaz
+* Sulfur
+* Phosphorus
+* Selenium
+* Antimony
+* Arsenic
+* Boron
+* Geramium
+* Tellurium
+* Silicon
+* Polonium
 
 ### Fantasy Ores
-Pootonium
-Avotum
-Logdotium
-Craintum
-Jeromium
-Redintium
-Ssundium
-Popularite
-Dandium
-Youtonium
-Melonlonyum
-Pumpkinite
-Theanum
-Prestonium
-Mumbonium
-Thinknum
-Teknum
-Sparkpolium
-Wooftonium
-Jenite
-Vibranium
-Dithulium
-Gingerite
-Barnite
-Lunium
-Solium
-Burptonium
-Leafyum
-Fieryum
-Aquaum
-Windium
-Balonium
-
+* Pootonium
+* Avotum
+* Logdotium
+* Craintum
+* Jeromium
+* Redintium
+* Ssundium
+* Popularite
+* Dandium
+* Youtonium
+* Melonlonyum
+* Pumpkinite
+* Theanum
+* Prestonium
+* Mumbonium
+* Thinknum
+* Teknum
+* Sparkpolium
+* Wooftonium
+* Jenite
+* Vibranium
+* Dithulium
+* Gingerite
+* Barnite
+* Lunium
+* Solium
+* Burptonium
+* Leafyum
+* Fieryum
+* Aquaum
+* Windium
+* Balonium
 
 ### Non Ore
-Americium
-Berkelium
-Bohrium
-Californium
-Copernicium
-Curium
-Darmstadtium
-Dubnium
-Einsteinium
-Fermium
-Flerovium
-Hassium
-Lawrencium
-Livermorium
-Meitnerium
-Moscovium
-Neptunium
-Nihonium
-Nobelium
-Oganesson
-Roentgenium
-Rutherfordium
-Seaborgium
-Tennessine
+* Americium
+* Berkelium
+* Bohrium
+* Californium
+* Copernicium
+* Curium
+* Darmstadtium
+* Dubnium
+* Einsteinium
+* Fermium
+* Flerovium
+* Hassium
+* Lawrencium
+* Livermorium
+* Meitnerium
+* Moscovium
+* Neptunium
+* Nihonium
+* Nobelium
+* Oganesson
+* Roentgenium
+* Rutherfordium
+* Seaborgium
+* Tennessine
 
 ## Alloys
 ### IRL Alloys
-Brass
-Bronze
-Steel
-Electrum
-Stainless Steel
-Invar
-Constantan
-Electrical Steel
+* Brass
+* Bronze
+* Steel
+* Electrum
+* Stainless Steel
+* Invar
+* Constantan
+* Electrical Steel
 
 ### Fantasy Alloys
-Mithrill
-Gasium
-Keehium
-Trendotium
-Yuotonium
-Savagium
-Quaelomentium
+* Mithrill
+* Gasium
+* Keehium
+* Trendotium
+* Yuotonium
+* Savagium
+* Quaelomentium
